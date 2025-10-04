@@ -6,5 +6,13 @@ RSpec.describe StringCalculator do
     it "responds to .add" do
       expect(StringCalculator).to respond_to(:add)
     end
+
+    it "returns 0 for empty input" do
+      expect(StringCalculator.add("")).to eq(0)
+    end
+
+    it "returns the number for single value" do
+      expect(StringCalculator.add("1")).to eq(1)
+    end
   end
 end
