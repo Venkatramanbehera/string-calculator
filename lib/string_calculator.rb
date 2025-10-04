@@ -2,7 +2,7 @@ class StringCalculator
   def self.add(numbers)
     return 0 if numbers.empty?
 
-    check = ","
+    check = ','
 
     number_strings = numbers
     nums = number_strings.split(check).map(&:to_i)
